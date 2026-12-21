@@ -1,39 +1,38 @@
 # ShiftLink
 
-**Smart Shift Handover & Workplace Communication Platform**
+**Smart shift handover & workplace communication platform**
 
-ShiftLink is an independent prototype exploring a simple problem: important information can get lost when one work shift hands over to the next.
+ShiftLink is an independent prototype for documenting workplace issues and making shift handovers clearer. It is not affiliated with, approved by, or connected to any company. All sample records are fictional.
 
-> This is a demonstration project. It is not affiliated with, approved by, or connected to GTT, Gonser Group, or any other company. All sample records are fictional. Do not add real employee, production, or confidential company information.
+## Current demo capabilities
 
-## Prototype features
-
-- Overview of open, in-progress, and completed notes.
-- Shift handover log with status filters.
-- Add a note with an area and priority.
-- Supervisor/management demo actions to update a note's status.
-- Activity log.
-- Arabic and English interface.
-- Responsive layout for desktop and mobile.
-- Local demo interactions; no account or server is connected.
+- Overview with calculated open, in-progress, completed, and handover-readiness metrics.
+- Handover center with search, status, priority, department, and sort controls.
+- Record details modal with metadata and activity history.
+- Create and validate new handover records.
+- Supervisor and management demo roles can change status; worker demo role is read-only for status changes.
+- Chronological activity log for record creation and status changes.
+- Arabic, English, and French interface with RTL/LTR layout switching.
+- Responsive desktop, tablet, and Android-friendly mobile layouts.
+- Local persistence using `localStorage`, including language and demo-role preferences.
+- Escaped user-generated text and reduced-motion support.
 
 ## Run it
 
-Open `index.html` in a browser, or publish the repository with GitHub Pages / another static hosting provider.
+Open `index.html` directly, or serve the folder with any static server:
+
+```bash
+python3 -m http.server 4173
+```
+
+Then open `http://localhost:4173`.
 
 ## Important limitations
 
-This first version is a front-end prototype. Notes are held in browser memory and are not shared between devices or users. It does not yet include authentication, a database, real-time updates, access control, or production integrations. Those features need a secure backend and proper authorization before any real workplace use.
+This remains a front-end demonstration. Records are stored only in the current browser and are not shared between devices or users. There is no real authentication, server-side authorization, database, real-time synchronization, audit-grade history, or production integration. The role switcher is explicitly a demo control and must not be treated as security.
 
-## Suggested next milestone
-
-Design the backend data model and permissions for three roles:
-- **Worker:** create and view relevant handover notes.
-- **Supervisor:** review notes and update their status.
-- **Management:** view high-level operational summaries.
-
-Build and test with fictional data first. Obtain explicit company approval before any pilot involving a real workplace.
+Before any real workplace pilot, add a secure backend, server-enforced permissions, authenticated users, a database, backups, and an approved data-retention policy. Do not enter confidential company or employee information into this demo.
 
 ## Deployment
 
-This project is published with Cloudflare Pages from the `main` branch.
+The project is configured as a static site and is published through Cloudflare Pages from the `main` branch. Any backend or authentication work should be introduced server-side without exposing credentials in frontend files.
