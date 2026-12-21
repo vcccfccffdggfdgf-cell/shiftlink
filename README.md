@@ -33,3 +33,7 @@ Design the backend data model and permissions for three roles:
 - **Management:** view high-level operational summaries.
 
 Build and test with fictional data first. Obtain explicit company approval before any pilot involving a real workplace.
+
+## Deployment
+
+This project is published with Cloudflare Pages from the `main` branch.
